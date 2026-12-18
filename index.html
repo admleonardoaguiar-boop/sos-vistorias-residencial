@@ -102,6 +102,17 @@
   .depo { background: #fff; border-radius: var(--raio); padding: 22px; box-shadow: 0 4px 14px rgba(11,37,69,.08); }
   .depo p { margin-bottom: 10px; }
   .depo cite { font-style: normal; font-size: 14px; color: var(--texto-sec); }
+  .aval { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: stretch; }
+  .aval-cartao { display: flex; flex-direction: column; gap: 14px; }
+  .aval-cartao .btn { align-self: flex-start; }
+  .aval-nota { display: flex; align-items: baseline; flex-wrap: wrap; gap: 10px; }
+  .aval-nota strong { font-size: 24px; line-height: 1.2; color: var(--azul); }
+  .aval-nota .estrelas { font-size: 24px; }
+  .aval-nota small { width: 100%; color: var(--texto-sec); font-size: 14px; }
+  .aval-mapa { display: flex; flex-direction: column; gap: 8px; }
+  .aval-mapa iframe { width: 100%; flex: 1; min-height: 340px; border: 0; border-radius: var(--raio); box-shadow: 0 4px 14px rgba(11,37,69,.08); background: #fff; }
+  .aval-mapa a { font-size: 14px; font-weight: 600; }
+  @media (max-width: 760px) { .aval { grid-template-columns: 1fr; } .aval-mapa iframe { min-height: 300px; } }
 
   /* ponte entre paginas */
   .ponte { background: var(--amarelo); color: var(--azul); }
@@ -165,7 +176,7 @@
     <p class="lead">Disjuntor caindo, tomada esquentando, cheiro de queimado ou imóvel antigo que nunca foi revisado? Faço a vistoria completa, explico os riscos em linguagem simples e entrego laudo com validade legal. Orçamento fechado antes da visita, a partir de R$ 500.</p>
     <div class="acoes">
       <a class="btn btn-wa" href="https://wa.me/5521964258095?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20SOS%20e%20quero%20agendar%20uma%20vistoria%20el%C3%A9trica%20na%20minha%20casa/apartamento." target="_blank" rel="noopener" data-servico="hero"><svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.9-1.8-6 0-5.9 4.9-10.7 11-10.7s11 4.8 11 10.7-4.9 10.9-11 10.9zm6-8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.3c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></svg>Agendar pelo WhatsApp</a>
-      <a class="btn btn-borda" href="https://www.google.com/search?q=SOS+Manuten%C3%A7%C3%A3o+Tec.+Predial&ludocid=6606525302143772732#lkt=LocalPoiReviews" target="_blank" rel="noopener"><span class="estrelas">★★★★★</span>&nbsp;Avaliações no Google</a>
+      <a class="btn btn-borda" href="https://www.google.com/search?q=SOS+Manuten%C3%A7%C3%A3o+Tec.+Predial&ludocid=6606525302143772732#lkt=LocalPoiReviews" target="_blank" rel="noopener">Veja nossas avaliações no Google</a>
     </div>
     <div class="confianca">
       <span>Laudo pela NBR 5410</span>
@@ -247,12 +258,19 @@
 <section id="avaliacoes">
   <div class="container">
     <h2>O que dizem os clientes</h2>
-    <p class="sub"><span class="estrelas">★★★★★</span> Nota 5,0 nas avaliações do Google</p>
-    <div class="grade">
-        <div class="depo"><p>"Excelente profissional, educado, pontual, com grande conhecimento de seu trabalho e com preços justos. Uma pessoa de confiança. Indico."</p><cite>Fe Faleiro, avaliação no Google</cite></div>
-        <div class="depo"><p>"Ótimos profissionais, pontuais e ainda de confiança, executam as atividades ligadas ao processo de prestação de serviço com a máxima perfeição e com qualidade."</p><cite>Saquarema Rio de Janeiro, avaliação no Google</cite></div>
+    <p class="sub">Avaliações reais de clientes, direto do Google.</p>
+    <div class="aval">
+        <div class="aval-cartao">
+          <div class="aval-nota"><strong>Avaliações no Google</strong><small>A janela mostra a nota ao vivo do Google, sempre atualizada. Clique para ler todas.</small></div>
+          <div class="depo"><p>"Excelente profissional, educado, pontual, com grande conhecimento de seu trabalho e com preços justos. Uma pessoa de confiança. Indico."</p><cite>Fe Faleiro, avaliação no Google</cite></div>
+          <div class="depo"><p>"Ótimos profissionais, pontuais e ainda de confiança, executam as atividades ligadas ao processo de prestação de serviço com a máxima perfeição e com qualidade."</p><cite>Saquarema Rio de Janeiro, avaliação no Google</cite></div>
+          <a class="btn btn-amarelo" href="https://www.google.com/search?q=SOS+Manuten%C3%A7%C3%A3o+Tec.+Predial&ludocid=6606525302143772732#lkt=LocalPoiReviews" target="_blank" rel="noopener">Ver todas as avaliações no Google</a>
+        </div>
+        <div class="aval-mapa">
+          <iframe src="https://maps.google.com/maps?cid=6606525302143772732&output=embed&hl=pt-BR" title="SOS no Google: nota e avaliações" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <a href="https://www.google.com/search?q=SOS+Manuten%C3%A7%C3%A3o+Tec.+Predial&ludocid=6606525302143772732#lkt=LocalPoiReviews" target="_blank" rel="noopener">Abrir no Google e deixar sua avaliação →</a>
+        </div>
       </div>
-      <p style="margin-top:22px"><a class="btn btn-amarelo" href="https://www.google.com/search?q=SOS+Manuten%C3%A7%C3%A3o+Tec.+Predial&ludocid=6606525302143772732#lkt=LocalPoiReviews" target="_blank" rel="noopener">Ver todas as avaliações no Google</a></p>
   </div>
 </section>
 
